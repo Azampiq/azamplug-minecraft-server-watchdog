@@ -1,0 +1,14 @@
+{
+  "SshHost": "minecraft-vps",
+  "SshUser": "watchdog",
+  "Port": 22,
+  "IdentityFile": "",
+  "KnownHostsFile": "",
+  "SystemdUnit": "minecraft.service",
+  "LogPath": "/opt/minecraft/logs/latest.log",
+  "DiskPath": "/",
+  "RefreshSeconds": 15,
+  "LogLines": 2000,
+  "ActivityWindowHours": 24,
+  "RecentSessionCount": 8
+}
