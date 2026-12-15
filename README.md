@@ -1,4 +1,4 @@
-# Minecraft Server Watchdog для Windows PowerShell
+# AzamPlug Minecraft Server Watchdog
 
 Отдельная консольная панель для наблюдения за Minecraft-сервером на Linux VPS. Это самостоятельная папка и PowerShell-инструмент: Telegram-бот не используется и не изменяется. Для живых показателей обязательно требуется SSH-подключение к VPS.
 
